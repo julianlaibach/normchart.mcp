@@ -6,10 +6,10 @@ variance analysis, for reporting and management presentations.
 
 ## What it contains
 
-- **The normchart connector** (`https://www.normchart.com/mcp`): ten tools to
+- **The normchart connector** (`https://www.normchart.com/mcp`): fifteen tools to
   browse the IBCS template catalogue, read and save the charts in your
-  normchart account, check a chart before saving it, and show the finished
-  chart.
+  normchart account, file them into groups, check a chart before saving it,
+  and show the finished chart.
 - **The normchart skill**: the workflow the assistant follows — read the
   authoring guide first, start from the closest template, check every
   configuration before saving, and show the finished chart once, at the end.

@@ -1,7 +1,7 @@
 {
   "name": "normchart",
   "displayName": "normchart",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "description": "Build and refine IBCS-compliant business charts from your data: start from an IBCS template or your open chart, fill in your figures, and get the finished chart with its configuration.",
   "author": {
     "name": "normchart",
